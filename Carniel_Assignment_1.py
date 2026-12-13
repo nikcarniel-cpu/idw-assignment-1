@@ -23,8 +23,8 @@ def euclidean_distance(row_1, col_1, row_2, col_2):
 
 
 #for row, row_list in enumerate(example_input):
-    for col, value in enumerate(row_list):
-        print(row, col, value)
+#    for col, value in enumerate(row_list):
+#        print(row, col, value)
 
 #this somehow needs to happen inside our function idw so the values should be stored. Since we want to interpolate the missing values,
 #  we need to store the known points and their values. This way we keep the known points and unknown points separate.
